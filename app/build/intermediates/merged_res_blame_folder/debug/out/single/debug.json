@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_activity_register.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_activity_login.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_item_row.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/item_row.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_fragment_list.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/fragment_list.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_activity_profile.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_activity_details.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/activity_details.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_fragment_map.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/menu_bottom_nav.xml.flat",
+        "source": "com.example.foundit.app-main-37:/menu/bottom_nav.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/menu_main_menu.xml.flat",
+        "source": "com.example.foundit.app-main-37:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.foundit.app-merged_res-35:/layout_activity_add_item.xml.flat",
+        "source": "com.example.foundit.app-main-37:/layout/activity_add_item.xml"
+    }
+]

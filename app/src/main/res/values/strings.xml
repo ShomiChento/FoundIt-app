@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Found It</string>
+    <string-array name="categories">
+        <item>Технологија</item>
+        <item>Документи</item>
+        <item>Клучеви</item>
+        <item>Паричници и чанти</item>
+        <item>Облека</item>
+        <item>Миленичиња</item>
+        <item>Останато</item>
+    </string-array>
+</resources>

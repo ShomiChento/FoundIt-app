@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <application
+        android:allowBackup="true"
+        android:label="Found it!"
+        android:theme="@style/Theme.FoundIt.Bar">
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="${MAPS_API_KEY}" />
+        <activity android:name=".LoginActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".RegisterActivity" android:exported="false" android:label="Регистрација" />
+        <activity android:name=".MainActivity" android:exported="false" android:theme="@style/Theme.FoundIt" />
+        <activity android:name=".DetailsActivity" android:exported="false" android:label="Детали" />
+        <activity android:name=".AddItemActivity" android:exported="false" android:label="Објава" />
+        <activity android:name=".ProfileActivity" android:exported="false" android:label="Профил" />
+        <activity android:name=".PickLocationActivity" android:exported="false" android:label="Избери локација" />
+    </application>
+</manifest>

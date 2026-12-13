@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <RadioGroup android:id="@+id/rgType" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbLost" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:checked="true" android:text="Изгубен" />
+            <RadioButton android:id="@+id/rbFound" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Пронајден" />
+        </RadioGroup>
+        <EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Име на предмет" android:inputType="textCapSentences" />
+        <EditText android:id="@+id/etDesc" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Опис" android:inputType="textMultiLine" android:minLines="2" />
+        <Spinner android:id="@+id/spCat" android:layout_width="match_parent" android:layout_height="48dp" />
+        <Button android:id="@+id/btnDate" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Датум" />
+        <EditText android:id="@+id/etLocation" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Локација (опис на место)" />
+        <Button android:id="@+id/btnLocation" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Користи моментална локација" />
+        <TextView android:id="@+id/tvCoords" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Координати: не се означени" />
+        <EditText android:id="@+id/etContact" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Контакт (телефон или е-пошта)" />
+        <ImageView android:id="@+id/img" android:layout_width="match_parent" android:layout_height="140dp"
+            android:scaleType="centerCrop" android:layout_marginTop="8dp" android:contentDescription="Фотографија" />
+        <Button android:id="@+id/btnPhoto" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Избери фотографија" />
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Зачувај" android:layout_marginTop="8dp" />
+    </LinearLayout>
+</ScrollView>

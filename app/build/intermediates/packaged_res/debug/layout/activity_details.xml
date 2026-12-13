@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <ImageView android:id="@+id/img" android:layout_width="match_parent" android:layout_height="220dp"
+            android:scaleType="centerCrop" android:contentDescription="Фотографија" />
+        <TextView android:id="@+id/tvName" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="22sp" android:textStyle="bold" android:layout_marginTop="12dp" />
+        <TextView android:id="@+id/tvStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textStyle="bold" android:textColor="@color/accent" />
+        <TextView android:id="@+id/tvDesc" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+        <TextView android:id="@+id/tvInfo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:lineSpacingExtra="4dp" />
+        <Button android:id="@+id/btnContact" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Контактирај" android:layout_marginTop="12dp" />
+        <Button android:id="@+id/btnMap" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Прикажи на мапа" />
+        <Button android:id="@+id/btnReturned" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Означи како вратено" />
+        <Button android:id="@+id/btnEdit" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Уреди" />
+        <Button android:id="@+id/btnDelete" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Избриши" />
+    </LinearLayout>
+</ScrollView>

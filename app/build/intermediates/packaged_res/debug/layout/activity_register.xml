@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:padding="32dp">
+    <EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Име и презиме" android:inputType="textPersonName" />
+    <EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Е-пошта" android:inputType="textEmailAddress" />
+    <EditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Лозинка (минимум 4 знаци)" android:inputType="textPassword" />
+    <EditText android:id="@+id/etConfirm" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Повтори лозинка" android:inputType="textPassword" />
+    <Button android:id="@+id/btnRegister" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Регистрација" android:layout_marginTop="16dp" />
+</LinearLayout>

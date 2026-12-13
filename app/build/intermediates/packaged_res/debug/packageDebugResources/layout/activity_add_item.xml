@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_margin="4dp" app:cardBackgroundColor="@color/card_bg"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp">
+            <RadioGroup android:id="@+id/rgType" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="horizontal" android:padding="12dp">
+                <RadioButton android:id="@+id/rbLost" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:checked="true" android:text="Изгубив предмет" />
+                <RadioButton android:id="@+id/rbFound" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Најдов предмет" />
+            </RadioGroup>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_margin="4dp" app:cardBackgroundColor="@color/card_bg"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Име на предмет">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etName"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textCapSentences" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:hint="Опис">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDesc"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:gravity="top" android:inputType="textMultiLine" android:minLines="3" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:text="Категорија" android:textColor="@color/text_muted" />
+                <Spinner android:id="@+id/spCat" style="@style/Widget.AppCompat.Spinner.Underlined"
+                    android:layout_width="match_parent" android:layout_height="48dp" />
+                <Button android:id="@+id/btnDate" style="@style/AppButton.Outlined"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="Датум" />
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:hint="Контакт (телефон или е-пошта)">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etContact"
+                        android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_margin="4dp" app:cardBackgroundColor="@color/card_bg"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="Локација (опис на место)">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/etLocation"
+                        android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <Button android:id="@+id/btnLocation" style="@style/AppButton.Outlined"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="Користи моментална локација" />
+                <Button android:id="@+id/btnPickMap" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:text="Избери точна локација на мапа" />
+                <TextView android:id="@+id/tvCoords" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:text="Координати: не се означени" android:textColor="@color/text_muted" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_margin="4dp" app:cardBackgroundColor="@color/card_bg"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@+id/img"
+                    android:layout_width="match_parent" android:layout_height="160dp"
+                    android:scaleType="centerCrop" android:background="@color/divider"
+                    app:shapeAppearanceOverlay="@style/Round12" android:contentDescription="Фотографија" />
+                <Button android:id="@+id/btnPhoto" style="@style/AppButton.Outlined"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="Избери фотографија" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button android:id="@+id/btnSave" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_margin="4dp" android:layout_marginTop="12dp" android:layout_marginBottom="16dp"
+            android:text="Зачувај" />
+    </LinearLayout>
+</ScrollView>
