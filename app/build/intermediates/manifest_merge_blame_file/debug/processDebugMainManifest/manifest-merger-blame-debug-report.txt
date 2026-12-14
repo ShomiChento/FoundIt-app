@@ -9,14 +9,14 @@
 9        android:targetSdkVersion="34" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:3:5-67
-11-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:3:22-64
+11-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:3:5-67
+11-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:3:22-64
 12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-12-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:4:5-79
-12-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:4:22-76
+12-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:4:5-79
+12-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:4:22-76
 13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-13-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:5:5-81
-13-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:5:22-78
+13-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:5:5-81
+13-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:5:22-78
 14    <!-- Include required permissions for Google Maps API to run. -->
 15    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 15-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\Com\.gradle\caches\8.13\transforms\a6c85fa1156b13882d526f6e3b336d6e\transformed\play-services-maps-18.2.0\AndroidManifest.xml:23:5-79
@@ -50,89 +50,89 @@
 31-->[androidx.core:core:1.9.0] C:\Users\Com\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
 32
 33    <application
-33-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:6:5-23:19
+33-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:6:5-23:19
 34        android:allowBackup="true"
-34-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:7:9-35
+34-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:7:9-35
 35        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 35-->[androidx.core:core:1.9.0] C:\Users\Com\.gradle\caches\8.13\transforms\00eeb73d329f60914ee7cf1a9183d8d3\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
 36        android:debuggable="true"
 37        android:extractNativeLibs="false"
 38        android:label="Found it!"
-38-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:8:9-34
+38-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:8:9-34
 39        android:testOnly="true"
 40        android:theme="@style/Theme.FoundIt.Bar" >
-40-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:9:9-49
+40-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:9:9-49
 41        <meta-data
 42            android:name="com.google.android.geo.API_KEY"
-42-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:10:20-65
+42-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:10:20-65
 43            android:value="AIzaSyDNZNpAXfub9wQV2RKOjlGR8AvTpaAz0bQ" />
-43-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:10:66-97
+43-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:10:66-97
 44
 45        <activity
-45-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:11:9-16:20
+45-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:11:9-16:20
 46            android:name="com.example.foundit.LoginActivity"
-46-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:11:19-48
+46-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:11:19-48
 47            android:exported="true" >
-47-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:11:49-72
+47-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:11:49-72
 48            <intent-filter>
-48-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:12:13-15:29
+48-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:12:13-15:29
 49                <action android:name="android.intent.action.MAIN" />
-49-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:13:17-69
-49-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:13:25-66
+49-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:13:17-69
+49-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:13:25-66
 50
 51                <category android:name="android.intent.category.LAUNCHER" />
-51-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:14:17-77
-51-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:14:27-74
+51-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:14:17-77
+51-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:14:27-74
 52            </intent-filter>
 53        </activity>
 54        <activity
-54-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:17:9-108
+54-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:17:9-108
 55            android:name="com.example.foundit.RegisterActivity"
-55-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:17:19-51
+55-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:17:19-51
 56            android:exported="false"
-56-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:17:52-76
+56-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:17:52-76
 57            android:label="Регистрација" />
-57-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:17:77-105
+57-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:17:77-105
 58        <activity
-58-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:18:9-112
+58-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:18:9-112
 59            android:name="com.example.foundit.MainActivity"
-59-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:18:19-47
+59-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:18:19-47
 60            android:exported="false"
-60-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:18:48-72
+60-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:18:48-72
 61            android:theme="@style/Theme.FoundIt" />
-61-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:18:73-109
+61-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:18:73-109
 62        <activity
-62-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:19:9-101
+62-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:19:9-101
 63            android:name="com.example.foundit.DetailsActivity"
-63-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:19:19-50
+63-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:19:19-50
 64            android:exported="false"
-64-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:19:51-75
+64-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:19:51-75
 65            android:label="Детали" />
-65-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:19:76-98
+65-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:19:76-98
 66        <activity
-66-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:20:9-101
+66-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:20:9-101
 67            android:name="com.example.foundit.AddItemActivity"
-67-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:20:19-50
+67-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:20:19-50
 68            android:exported="false"
-68-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:20:51-75
+68-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:20:51-75
 69            android:label="Објава" />
-69-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:20:76-98
+69-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:20:76-98
 70        <activity
-70-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:21:9-101
+70-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:21:9-101
 71            android:name="com.example.foundit.ProfileActivity"
-71-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:21:19-50
+71-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:21:19-50
 72            android:exported="false"
-72-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:21:51-75
+72-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:21:51-75
 73            android:label="Профил" />
-73-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:21:76-98
+73-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:21:76-98
 74        <activity
-74-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:22:9-115
+74-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:22:9-115
 75            android:name="com.example.foundit.PickLocationActivity"
-75-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:22:19-55
+75-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:22:19-55
 76            android:exported="false"
-76-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:22:56-80
+76-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:22:56-80
 77            android:label="Избери локација" />
-77-->C:\Users\Com\Downloads\founditclaude\FoundItCl\app\src\main\AndroidManifest.xml:22:81-112
+77-->C:\Users\Com\Desktop\founditMilos\FoundIt\app\src\main\AndroidManifest.xml:22:81-112
 78        <!-- Needs to be explicitly declared on P+ -->
 79        <uses-library
 79-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\Com\.gradle\caches\8.13\transforms\a6c85fa1156b13882d526f6e3b336d6e\transformed\play-services-maps-18.2.0\AndroidManifest.xml:39:9-41:40
